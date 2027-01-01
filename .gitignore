@@ -1,0 +1,32 @@
+
+# Build files
+target/
+build/
+dist/
+*.class
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+credentials.json
+secrets.json
+
+# IDE files
+.idea/
+.vscode/
+
+# Personal documents
+*.docx
+*.doc
+Thumbs.db
+
